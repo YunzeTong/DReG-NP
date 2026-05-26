@@ -1,0 +1,3 @@
+# Placeholder for VAE tail checkpoint
+# This should contain the VAE tail weights
+# In actual usage, this would be a binary safetensors file

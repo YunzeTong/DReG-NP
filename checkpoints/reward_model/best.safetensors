@@ -1,0 +1,3 @@
+# Placeholder for reward model checkpoint
+# This should contain the trained reward model weights
+# In actual usage, this would be a binary safetensors file

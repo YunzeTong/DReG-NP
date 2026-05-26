@@ -1,0 +1,12 @@
+CUDA_VISIBLE_DEVICES=1 python train_reward_model.py \
+    --multi_prompts_path data/prompts/prompt_list.txt \
+    --save_checkpoint_path "checkpoints/reward_model" \
+    --device cuda --n_steps 50 \
+    --torch_dtype bfloat16 --epoch 100 \
+    --start_training_seed 0 --final_training_seed 300 \
+    --start_val_seed 300 --final_val_seed 350 \
+    --image_size_for_VLM 256 \
+    --path2logits "data/scores/prob_scores" \
+    --batch_size 8 --height 1024 --width 1024 \
+    --add_ce_constraint --lr 0.0001 \
+    --path2filtered_token data/filtered_tokens.txt

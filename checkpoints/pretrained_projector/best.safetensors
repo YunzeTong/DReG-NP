@@ -1,0 +1,3 @@
+# Placeholder for pretrained projector checkpoint
+# This should contain the pretrained noise projector weights
+# In actual usage, this would be a binary safetensors file
